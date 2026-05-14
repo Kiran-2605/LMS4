@@ -65,6 +65,7 @@ Thumbs.db
 
 # local databases
 *.sqlite3
+scratch/
 
 # GitHub Actions artifacts
-.github/workflows/*.yml
+# .github/workflows/*.yml
