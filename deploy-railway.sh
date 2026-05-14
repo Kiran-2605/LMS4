@@ -1,0 +1,20 @@
+#!/bin/bash
+# Railway.app Deployment Script
+
+echo "🚀 Deploying LMS4 to Railway.app"
+echo ""
+echo "Prerequisites:"
+echo "1. Visit https://railway.app and sign up with GitHub"
+echo ""
+echo "Steps:"
+echo "1. Go to https://railway.app/dashboard"
+echo "2. Click 'New Project' → 'Deploy from GitHub'"
+echo "3. Select repository: Kiran-2605/LMS4"
+echo "4. Railway auto-detects Dockerfile and deploys automatically"
+echo "5. Add environment variables in Railway dashboard:"
+echo "   - SECRET_KEY: (generate a random key)"
+echo "   - DEBUG: False"
+echo "   - ALLOWED_HOSTS: your-railway-domain.up.railway.app"
+echo ""
+echo "To generate a SECRET_KEY, run:"
+echo "python -c 'from django.core.management.utils import get_random_secret_key; print(get_random_secret_key())'"
